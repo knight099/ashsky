@@ -1,0 +1,35 @@
+#!/bin/bash
+DIR="assets/docs"
+BASE="https://assets.zyrosite.com/dJo531vN51t06RgQ"
+
+# Catalog PDFs
+curl -sL "$BASE/biochemistry-reagents-catalog-new8-1-fxPNOW9KTXAJ3z3w.pdf" -o "$DIR/biochemistry-reagents-catalog.pdf"
+curl -sL "$BASE/hematology-reagents-VVvGrN1YMjG59DtP.pdf" -o "$DIR/hematology-reagents-catalog.pdf"
+
+# Individual product PDFs
+curl -sL "$BASE/albumin--AGB2NV0PD7u5Z1Gq.pdf" -o "$DIR/albumin.pdf"
+curl -sL "$BASE/total-protine-Yyv9G5Er1JtPOzv8.pdf" -o "$DIR/total-protein.pdf"
+curl -sL "$BASE/calcium-YKb39v0O5jSgRBJL.pdf" -o "$DIR/calcium.pdf"
+curl -sL "$BASE/sodium-AE0Pzyv52MIpVDLy.pdf" -o "$DIR/sodium.pdf"
+curl -sL "$BASE/potassium-AoPWkQNbGWUOo7BJ.pdf" -o "$DIR/potassium.pdf"
+curl -sL "$BASE/chloride-Y4LDa2l7b2Tla9PW.pdf" -o "$DIR/chloride.pdf"
+curl -sL "$BASE/aymlase-m2W86P1aO4hyOe04.pdf" -o "$DIR/amylase.pdf"
+curl -sL "$BASE/creatinine-YZ984N5KDlfq1lK8.pdf" -o "$DIR/creatinine-2r.pdf"
+curl -sL "$BASE/creatinine-kini-AE0PzyqnklTREkxX.pdf" -o "$DIR/creatinine-1r.pdf"
+curl -sL "$BASE/bilirubin-Yyv9G5aO3qtQN64V.pdf" -o "$DIR/bilirubin.pdf"
+curl -sL "$BASE/ldh---p-Awv4G5Jpg0SBn64N.pdf" -o "$DIR/ldh-p.pdf"
+curl -sL "$BASE/ldl---cholesterol-AE0Pzy2QWxIrzMop.pdf" -o "$DIR/ldl-cholesterol.pdf"
+curl -sL "$BASE/hdl-cholesterol-A1aPjl1o2JS9jBbV.pdf" -o "$DIR/hdl-cholesterol.pdf"
+curl -sL "$BASE/sgot-AVL7VXr4MPuoWvpz.pdf" -o "$DIR/sgot.pdf"
+curl -sL "$BASE/sgpt-mnlWBkQaLei3PZRy.pdf" -o "$DIR/sgpt.pdf"
+curl -sL "$BASE/tg-m7V3oj629LUjLXn8.pdf" -o "$DIR/triglyceride.pdf"
+curl -sL "$BASE/cholestoral-YKb39xy4L2CVqbkj.pdf" -o "$DIR/cholesterol.pdf"
+curl -sL "$BASE/urea-uv-YleWZN6koRHVBBbL.pdf" -o "$DIR/urea-uv.pdf"
+curl -sL "$BASE/uric-acid-AR0LqzGK5DtJMBE9.pdf" -o "$DIR/uric-acid.pdf"
+curl -sL "$BASE/alk-pho-Awv4GynlrPhKOGnw.pdf" -o "$DIR/alkaline-phosphatase.pdf"
+curl -sL "$BASE/glucose-ALpelGEqjBtz3PJl.pdf" -o "$DIR/glucose.pdf"
+curl -sL "$BASE/lipase-dJoZqONjrMSQyMnM.pdf" -o "$DIR/lipase.pdf"
+curl -sL "$BASE/crp-ashsky-d951jryzMOUkMXNe.pdf" -o "$DIR/crp.pdf"
+curl -sL "$BASE/ra-mv0Wz4Vl0zIj2r07.pdf" -o "$DIR/ra-factor.pdf"
+
+echo "PDFs downloaded!"
